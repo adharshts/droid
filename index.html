@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DROID 5.0 | IEEE FISAT SB</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Orbitron:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#061a40;
+color:white;
+overflow-x:hidden;
+}
+
+/* Animated Background */
+
+body::before{
+content:"";
+position:fixed;
+width:200%;
+height:200%;
+background:linear-gradient(45deg,#021233,#0a2a66,#0f52ba,#3fa9f5,#0a2a66);
+animation:bgMove 20s linear infinite;
+z-index:-1;
+}
+
+@keyframes bgMove{
+0%{transform:translate(0,0)}
+50%{transform:translate(-25%,-25%)}
+100%{transform:translate(0,0)}
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:16px 7%;
+background:#031633;
+position:fixed;
+width:100%;
+z-index:1000;
+}
+
+.logo{display:flex;align-items:center;gap:12px;}
+.logo img{height:45px;}
+
+nav a{
+color:#cfe8ff;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:90px;
+font-family:'Orbitron';
+letter-spacing:6px;
+color:#3fa9f5;
+}
+
+.hero p{
+margin-top:15px;
+color:#cfe8ff;
+font-size:18px;
+}
+
+/* BUTTON */
+
+.btn{
+margin-top:30px;
+padding:16px 42px;
+border-radius:30px;
+border:none;
+background:linear-gradient(90deg,#3fa9f5,#0f52ba);
+color:white;
+cursor:pointer;
+font-size:16px;
+}
+
+/* SECTION */
+
+.section{padding:110px 9%;}
+.section h2{
+font-size:44px;
+margin-bottom:25px;
+color:#3fa9f5;
+}
+
+/* ABOUT TEXT (FONT CHANGED HERE) */
+
+.about-text{
+font-family:'Orbitron',sans-serif;
+color:#d8ecff;
+line-height:1.9;
+font-size:16px;
+max-width:900px;
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+align-items:stretch;
+}
+
+/* CARD */
+
+.card{
+background:rgba(255,255,255,.06);
+border:1px solid rgba(63,169,245,.3);
+padding:30px;
+border-radius:18px;
+transition:.4s;
+min-height:220px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border:1px solid #3fa9f5;
+}
+
+.card h3{
+margin-bottom:12px;
+color:#3fa9f5;
+}
+
+/* CARD DESCRIPTION FONT CHANGED HERE */
+
+.card p{
+font-family:'Orbitron',sans-serif;
+color:#d8ecff;
+font-size:14px;
+line-height:1.7;
+}
+
+/* VENUE */
+
+.venue{
+background:linear-gradient(90deg,#0f52ba,#3fa9f5);
+padding:70px;
+border-radius:22px;
+text-align:center;
+font-size:20px;
+}
+
+/* FORM */
+
+input,textarea{
+width:100%;
+padding:13px;
+margin-top:12px;
+border-radius:8px;
+border:none;
+}
+
+/* FOOTER */
+
+footer{
+background:#031633;
+padding:60px 9%;
+margin-top:70px;
+}
+
+.footer-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+}
+
+.footer-title{
+color:#3fa9f5;
+font-size:20px;
+margin-bottom:15px;
+}
+
+.footer-text{
+color:#cfe8ff;
+line-height:1.8;
+}
+
+.footer-links a{
+display:block;
+color:#cfe8ff;
+text-decoration:none;
+margin-bottom:8px;
+transition:.3s;
+}
+
+.footer-links a:hover{
+color:#3fa9f5;
+padding-left:5px;
+}
+
+.footer-bottom{
+text-align:center;
+margin-top:40px;
+padding-top:20px;
+border-top:1px solid rgba(255,255,255,.1);
+color:#9cc9ff;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">
+<img src="https://www.ieeefisat.org/assets/img/sblogo.webp">
+<b>DROID 5.0</b>
+</div>
+
+<div>
+<a href="#about">About IEEE</a>
+<a href="#agenda">Agenda</a>
+<a href="#venue">Venue</a>
+<a href="#register">Register</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<div class="hero">
+<h1>DROID 5.0</h1>
+<p>Flagship Robotics Event by IEEE FISAT SB & IEEE RAS SBC</p>
+<p>📅 13 July 2026</p>
+<button class="btn" onclick="location.href='#register'">Register Now</button>
+</div>
+
+<div class="section" id="about">
+<h2>About IEEE & IEEE FISAT SB</h2>
+<div class="about-text">
+The Institute of Electrical and Electronics Engineers (IEEE) is the world’s largest technical professional organization with over 400,000 members across 160+ countries. It promotes technological innovation and excellence in electrical engineering, computer science and emerging technologies.
+
+Established in 2003, IEEE FISAT Student Branch is among the top five student branches in Kerala with more than 460 active members and 100+ new additions each year. The branch actively organizes impactful flagship events such as DROID, Spectrospect, SIGNIFY, IMPULSE, WIEve Epilogue and RIDE.
+
+Darrel Chong Bronze Medal – 2022  
+IEEE Region 10 Exemplary Student Branch Award – 2022-2024  
+IEEE India Council Outstanding Branch – 2022  
+2nd Largest Branch in IEEE Kerala Section
+</div>
+</div>
+
+<div class="section" id="agenda">
+<h2>Event Agenda</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Robotics Workshops</h3>
+<p>Hands-on sessions focused on robot design, embedded integration, sensor systems and real-time robotics implementation.</p>
+</div>
+
+<div class="card">
+<h3>AI Expert Talks</h3>
+<p>Industry professionals and researchers share insights on machine learning, automation trends and future technological advancements.</p>
+</div>
+
+<div class="card">
+<h3>Automation Training</h3>
+<p>Practical exposure to industrial automation concepts including PLC programming, control systems and smart manufacturing.</p>
+</div>
+
+<div class="card">
+<h3>Hackathon & Project Expo</h3>
+<p>Teams collaborate to build innovative robotics solutions and showcase projects evaluated by experts and mentors.</p>
+</div>
+
+</div>
+</div>
+
+<div class="section" id="venue">
+<h2>Venue</h2>
+<div class="venue">
+Federal Institute of Science and Technology (FISAT)<br>
+Hormis Nagar, Mookkannoor<br>
+Angamaly, Kerala
+</div>
+</div>
+
+<div class="section" id="register">
+<h2>Registration</h2>
+<div class="grid">
+<div class="card"><h3>IEEE Members</h3><p>Registration Fee: ₹300</p></div>
+<div class="card"><h3>Non-IEEE Members</h3><p>Registration Fee: ₹500</p></div>
+</div>
+<br>
+<button class="btn">Proceed to Register</button>
+</div>
+
+<div class="section" id="contact">
+<h2>Query Form</h2>
+<form class="card">
+<input type="text" placeholder="Name">
+<input type="email" placeholder="Email">
+<textarea rows="4" placeholder="Message"></textarea>
+<br><br>
+<button class="btn">Submit</button>
+</form>
+</div>
+
+<footer>
+
+<div class="footer-container">
+
+<div>
+<div class="footer-title">IEEE FISAT SB</div>
+<div class="footer-text">
+Hormis Nagar, Mookkannoor<br>
+Angamaly, Kerala
+</div>
+</div>
+
+<div>
+<div class="footer-title">Contact</div>
+<div class="footer-links">
+<a href="mailto:fisatieeesb@gmail.com">fisatieeesb@gmail.com</a>
+<a href="https://www.ieeefisat.org/" target="_blank">Official Website</a>
+</div>
+</div>
+
+<div>
+<div class="footer-title">Follow Us</div>
+<div class="footer-links">
+<a href="https://www.youtube.com/@ieeefisatsb1414" target="_blank">YouTube</a>
+<a href="https://www.facebook.com/ieeefisat/" target="_blank">Facebook</a>
+<a href="https://www.linkedin.com/in/ieeefisatsb/?originalSubdomain=in" target="_blank">LinkedIn</a>
+</div>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+© 2026 IEEE FISAT Student Branch | DROID 5.0
+</div>
+
+</footer>
+
+</body>
+</html>
